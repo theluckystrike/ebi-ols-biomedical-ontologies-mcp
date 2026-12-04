@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/ebi-ols-biomedical-ontologies-mcp",
+  "title": "EBI OLS Biomedical Ontologies MCP",
+  "description": "Live EBI Ontology Lookup Service (OLS4) search for EFO, MONDO, GO, HPO, and SNOMED biomedical terms.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/ebi-ols-biomedical-ontologies-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/ebi-ols-biomedical-ontologies-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ebi-ols-biomedical-ontologies-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
